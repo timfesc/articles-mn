@@ -2,6 +2,13 @@
   "articles": [
     {
       "category": "Бүтээгдэхүүн",
+      "image": "https://www.lg.com/content/dam/channel/wcms/kz/aa-august/30/prev.png",
+      "title": "Төв Азийн айл өрхийн ахуй ба дадал",
+      "date": "26.11.2026",
+      "link": "https://lge.mn/lg-magazine/lg-central-asia-homes-map/"
+    },
+    {
+      "category": "Бүтээгдэхүүн",
       "image": "https://www.lg.com/content/dam/channel/wcms/kz/aa-nov/7/11.png",
       "title": "LG Electronics: 2027 оны бүтцийн өөрчлөлт ба томилгоо",
       "date": "20.11.2026",
