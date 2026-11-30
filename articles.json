@@ -2,6 +2,13 @@
   "articles": [
     {
       "category": "Бүтээгдэхүүн",
+      "image": "https://www.lg.com/content/dam/channel/wcms/kz/aa-nov/7/11.png",
+      "title": "LG Electronics: 2027 оны бүтцийн өөрчлөлт ба томилгоо",
+      "date": "20.11.2026",
+      "link": "https://lge.mn/lg-magazine/lg-electronics-2027-ony-buttsiin-oorchlolt-ba-udirdlagyn-tomilgoog-zarlalaa/"
+    },
+    {
+      "category": "Бүтээгдэхүүн",
       "image": "https://www.lg.com/content/dam/channel/wcms/kz/aa-nov/7/PREVIEW.png",
       "title": "LG OLED evo AI: W6, G6, C6 загваруудын харьцуулалт ",
       "date": "18.11.2026",
