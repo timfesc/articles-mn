@@ -2,6 +2,13 @@
   "articles": [
     {
       "category": "Бүтээгдэхүүн",
+      "image": "https://www.lg.com/content/dam/channel/wcms/kz/aa-nov/8/PREVIEW.png",
+      "title": "Хүнсийг хөргөгчинд хэрхэн хадгалах вэ",
+      "date": "30.11.2026",
+      "link": "https://lge.mn/lg-magazine/khunsnii-buteegdehuuniig-khorgogchind-khadgalakh/"
+    },
+    {
+      "category": "Бүтээгдэхүүн",
       "image": "https://www.lg.com/content/dam/channel/wcms/kz/aa-august/31/PREVIEW.png",
       "title": "LG UltraGear G5 25G590B — 1000 Гц-ийн тоглоомын монитор",
       "date": "27.11.2026",
