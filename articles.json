@@ -1,6 +1,13 @@
 {
   "articles": [
     {
+      "category": "Компани",
+      "image": "https://www.lg.com/content/dam/channel/wcms/kz/aa-nov/12/PREVIEW.png",
+      "title": "LG-ийн 2026 оны гол инноваци, ололт амжилтууд",
+      "date": "24.12.2026",
+      "link": "https://lge.mn/lg-magazine/innovatsyn-zhil-lg-iin-2026-ony-gol-shinelel-bolon-amjiltuud/"
+    },
+    {
       "category": "Бүтээгдэхүүн",
       "image": "https://www.lg.com/content/dam/channel/wcms/kz/aa-nov/11/PREVIEW.png",
       "title": "LG роботын хиймэл оюунд дэлхийн анхны UL 3115 сертификат авлаа",
